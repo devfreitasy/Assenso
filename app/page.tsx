@@ -533,9 +533,8 @@ function ServiceAvatar({
 }) {
   const sources = useMemo(() => logoSourcesFor(name, logoDomain), [name, logoDomain]);
   const sourceKey = sources.join("|");
-  const [sourceIndex, setSourceIndex] = useState(0);
-
-  useEffect(() => setSourceIndex(0), [sourceKey]);
+  const [sourceState, setSourceState] = useState({ key: sourceKey, index: 0 });
+  const sourceIndex = sourceState.key === sourceKey ? sourceState.index : 0;
 
   return (
     <span
@@ -543,12 +542,19 @@ function ServiceAvatar({
       aria-hidden="true"
     >
       {sources[sourceIndex] ? (
+        // External service icons use multiple fallbacks that are not compatible with Next Image optimization.
+        // eslint-disable-next-line @next/next/no-img-element
         <img
           src={sources[sourceIndex]}
           alt=""
           loading="lazy"
           referrerPolicy="no-referrer"
-          onError={() => setSourceIndex((index) => index + 1)}
+          onError={() =>
+            setSourceState((current) => ({
+              key: sourceKey,
+              index: current.key === sourceKey ? current.index + 1 : 1,
+            }))
+          }
         />
       ) : (
         name.slice(0, 1).toUpperCase()
@@ -568,7 +574,11 @@ function UserAvatar({ name, photo, large = false }: { name: string; photo: strin
 
   return (
     <span className={large ? "avatar large has-photo" : "avatar has-photo"}>
-      {photo ? <img src={photo} alt={`Foto de perfil de ${name}`} /> : initials}
+      {photo ? (
+        // Profile photos are local data URLs and never pass through a remote image optimizer.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={photo} alt={`Foto de perfil de ${name}`} />
+      ) : initials}
     </span>
   );
 }
@@ -1091,34 +1101,28 @@ function SubscriptionForm({
   onOpenChange: (open: boolean) => void;
 }) {
   const { currency: displayCurrency } = useContext(CurrencyContext);
-  const [form, setForm] = useState<FormState>(emptyForm);
+  const [form, setForm] = useState<FormState>(() =>
+    initial
+      ? {
+          name: initial.name,
+          category: initial.category,
+          amount: initial.amount,
+          currency: subscriptionCurrency(initial),
+          frequency: initial.frequency,
+          nextCharge: initial.nextCharge,
+          paymentMethod: initial.paymentMethod,
+          reminderDays: initial.reminderDays,
+          logoDomain: initial.logoDomain || findCatalogService(initial.name)?.domain || "",
+        }
+      : {
+          ...emptyForm,
+          currency: displayCurrency,
+          nextCharge: dateAfter(7),
+          reminderDays: defaultReminder,
+        },
+  );
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [saving, setSaving] = useState(false);
-
-  useEffect(() => {
-    if (!open) return;
-    setForm(
-      initial
-        ? {
-            name: initial.name,
-            category: initial.category,
-            amount: initial.amount,
-            currency: subscriptionCurrency(initial),
-            frequency: initial.frequency,
-            nextCharge: initial.nextCharge,
-            paymentMethod: initial.paymentMethod,
-            reminderDays: initial.reminderDays,
-            logoDomain: initial.logoDomain || findCatalogService(initial.name)?.domain || "",
-          }
-        : {
-            ...emptyForm,
-            currency: displayCurrency,
-            nextCharge: dateAfter(7),
-            reminderDays: defaultReminder,
-          },
-    );
-    setErrors({});
-  }, [open, initial, defaultReminder, displayCurrency]);
 
   const duplicate = subscriptions.find(
     (subscription) =>
@@ -2006,6 +2010,7 @@ export default function Home() {
   }
 
   useEffect(() => {
+    /* eslint-disable react-hooks/set-state-in-effect -- Browser-owned state is intentionally hydrated after mount to keep SSR deterministic. */
     try {
       const stored = window.localStorage.getItem(STORAGE_KEY);
       const profile = window.localStorage.getItem(PROFILE_KEY);
@@ -2051,6 +2056,7 @@ export default function Home() {
       setHydrated(true);
       void refreshExchangeRates(false);
     }
+    /* eslint-enable react-hooks/set-state-in-effect */
   }, []);
 
   useEffect(() => {
@@ -2478,6 +2484,7 @@ export default function Home() {
       </main>
 
       <SubscriptionForm
+        key={`${formOpen ? "open" : "closed"}-${editing?.id ?? "new"}-${currency}-${defaultReminder}`}
         initial={editing}
         subscriptions={subscriptions}
         defaultReminder={defaultReminder}

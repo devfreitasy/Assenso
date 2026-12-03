@@ -16,12 +16,15 @@
   <a href="https://github.com/devfreitasy/Assenso/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/devfreitasy/Assenso?style=flat-square&color=0a0a0a" /></a>
   <a href="https://github.com/devfreitasy/Assenso/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/devfreitasy/Assenso?style=flat-square&color=0a0a0a" /></a>
   <a href="https://github.com/devfreitasy/Assenso/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/devfreitasy/Assenso?style=flat-square&color=0a0a0a" /></a>
+  <a href="https://github.com/devfreitasy/Assenso/actions/workflows/quality.yml"><img alt="Quality" src="https://img.shields.io/github/actions/workflow/status/devfreitasy/Assenso/quality.yml?branch=main&style=flat-square&label=quality&color=0a0a0a" /></a>
+  <a href="./LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/license-MIT-0a0a0a?style=flat-square" /></a>
   <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-0a0a0a?style=flat-square&logo=nextdotjs&logoColor=white" />
   <img alt="React 19" src="https://img.shields.io/badge/React-19-0a0a0a?style=flat-square&logo=react&logoColor=white" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9-0a0a0a?style=flat-square&logo=typescript&logoColor=white" />
 </div>
 
 <div align="center">
+  <a href="https://assenso-painel.iagofreitasshorts2.chatgpt.site"><strong>Ver demonstração</strong></a>&nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#-sobre-o-projeto">Sobre</a>&nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#-funcionalidades">Funcionalidades</a>&nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#-como-executar">Instalação</a>&nbsp;&nbsp;•&nbsp;&nbsp;
@@ -42,6 +45,25 @@ O projeto segue uma abordagem **local-first**: assinaturas, preferências, foto 
 | Clareza financeira | Decisões no prazo | Privacidade por padrão |
 | :--- | :--- | :--- |
 | Consolide custos mensais, projeções anuais e orçamento em uma única visão. | Receba contexto para manter ou cancelar antes da próxima cobrança. | Seus dados pessoais ficam no `localStorage` do navegador. |
+
+## ◫ Interface
+
+<div align="center">
+  <a href="https://assenso-painel.iagofreitasshorts2.chatgpt.site">
+    <img src="./public/screenshots/dashboard-desktop.png" alt="Dashboard do Assenso em tema claro" width="100%" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./public/screenshots/dashboard-dark.png" alt="Dashboard do Assenso em tema escuro" width="72%" />
+  <img src="./public/screenshots/dashboard-mobile.png" alt="Dashboard do Assenso em dispositivo móvel" width="22%" />
+</div>
+
+<div align="center">
+  <sub>Tema claro, tema escuro e experiência responsiva.</sub>
+</div>
 
 ## ◈ Funcionalidades
 
@@ -193,7 +215,13 @@ Contribuições são bem-vindas. Para propor uma melhoria:
 4. registre um commit objetivo;
 5. envie a branch e abra um Pull Request com contexto e evidências visuais quando aplicável.
 
-Para relatar problemas ou sugerir funcionalidades, utilize as [Issues](https://github.com/devfreitasy/Assenso/issues).
+Leia o [guia de contribuição](CONTRIBUTING.md) antes de começar. Para relatar problemas ou sugerir funcionalidades, utilize as [Issues](https://github.com/devfreitasy/Assenso/issues). Vulnerabilidades devem seguir a [política de segurança](SECURITY.md).
+
+## 📄 Licença
+
+Distribuído sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para os termos completos.
+
+As mudanças de cada versão estão registradas no [CHANGELOG](CHANGELOG.md).
 
 ## 👤 Autor
 

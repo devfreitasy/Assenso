@@ -1,0 +1,33 @@
+name: Sugerir uma melhoria
+description: Proponha uma funcionalidade ou evolução para o produto.
+title: "[Melhoria]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou oportunidade
+      description: Qual necessidade esta melhoria resolveria?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solução sugerida
+      description: Descreva como a experiência poderia funcionar.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: Existe outra forma de resolver o mesmo problema?
+  - type: checkboxes
+    id: principles
+    attributes:
+      label: Princípios do projeto
+      options:
+        - label: A sugestão preserva a abordagem local-first ou explica por que uma exceção é necessária.
+          required: true
+        - label: Pesquisei sugestões semelhantes nas Issues.
+          required: true
