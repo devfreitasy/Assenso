@@ -1,0 +1,32 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="50" y1="0" x2="1160" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#050505"/><stop offset="1" stop-color="#1c1c1b"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(990 80) rotate(124) scale(520 560)" gradientUnits="userSpaceOnUse"><stop stop-color="white" stop-opacity=".18"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="460" y="30" width="740" height="580" filterUnits="userSpaceOnUse"><feDropShadow dy="25" stdDeviation="27" flood-opacity=".5"/></filter>
+    <clipPath id="clip"><rect x="546" y="102" width="572" height="426" rx="22"/></clipPath>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#glow)"/>
+  <g opacity=".1" stroke="white"><path d="M0 96H1200M0 534H1200"/><path d="M84 0V630M1116 0V630"/></g>
+  <g transform="translate(86 86)">
+    <g stroke="white" stroke-width="6" stroke-linecap="round"><path d="M38 51V30.5C38 20.8 30.2 13 20.5 13S3 20.8 3 30.5"/><path d="M3 40.5C3 50.2 10.8 58 20.5 58c5.9 0 11.1-2.8 14.3-7.1"/></g>
+    <text x="58" y="47" fill="white" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="4">ASSENSO</text>
+  </g>
+  <text x="86" y="235" fill="white" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="650" letter-spacing="-3.2"><tspan x="86">Assinaturas sob</tspan><tspan x="86" dy="67">controle.</tspan></text>
+  <text x="89" y="388" fill="#aaa9a4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21"><tspan x="89">Organize cobranças, acompanhe gastos</tspan><tspan x="89" dy="31">e renove com mais clareza.</tspan></text>
+  <g transform="translate(88 484)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="650"><rect width="142" height="40" rx="20" fill="white"/><circle cx="22" cy="20" r="5" fill="#0a0a0a"/><text x="38" y="26" fill="#0a0a0a">LOCAL-FIRST</text><rect x="153" width="143" height="40" rx="20" fill="white" fill-opacity=".08" stroke="white" stroke-opacity=".14"/><text x="178" y="26" fill="#eaeae7">8 MOEDAS</text></g>
+  <g filter="url(#shadow)" clip-path="url(#clip)">
+    <rect x="546" y="102" width="572" height="426" rx="22" fill="#f5f5f2"/><rect x="546" y="102" width="126" height="426" fill="#090909"/>
+    <g transform="translate(568 128)" stroke="white" stroke-width="3.2" stroke-linecap="round"><path d="M19 24V13.5C19 8.3 14.7 4 9.5 4S0 8.3 0 13.5"/><path d="M0 18C0 23.2 4.3 27.5 9.5 27.5c3 0 5.7-1.4 7.5-3.7"/></g>
+    <text x="596" y="148" fill="white" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.3">ASSENSO</text>
+    <rect x="560" y="187" width="98" height="34" rx="9" fill="#f5f5f2"/>
+    <g fill="#717171"><circle cx="575" cy="244" r="4"/><circle cx="575" cy="282" r="4"/><circle cx="575" cy="320" r="4"/><rect x="586" y="240" width="42" height="7" rx="3.5"/><rect x="586" y="278" width="52" height="7" rx="3.5"/><rect x="586" y="316" width="38" height="7" rx="3.5"/></g><circle cx="575" cy="204" r="4" fill="#111"/><rect x="586" y="200" width="49" height="7" rx="3.5" fill="#1b1b1b"/>
+    <g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="700" y="147" fill="#0a0a0a" font-size="19" font-weight="650">Bom dia, Iago</text><text x="700" y="167" fill="#777772" font-size="9">Aqui está o resumo das suas assinaturas.</text><rect x="1039" y="126" width="55" height="29" rx="8" fill="#0a0a0a"/><text x="1051" y="145" fill="white" font-size="9" font-weight="650">+ Nova</text>
+      <g transform="translate(700 194)"><rect width="119" height="76" rx="12" fill="white" stroke="#e0e0dc"/><text x="13" y="22" fill="#777772" font-size="8">Gasto mensal</text><text x="13" y="48" fill="#0a0a0a" font-size="18" font-weight="650">R$ 326,70</text><text x="13" y="64" fill="#8a8a85" font-size="7">5 assinaturas ativas</text></g>
+      <g transform="translate(830 194)"><rect width="119" height="76" rx="12" fill="white" stroke="#e0e0dc"/><text x="13" y="22" fill="#777772" font-size="8">Projeção anual</text><text x="13" y="48" fill="#0a0a0a" font-size="18" font-weight="650">R$ 3.920</text><text x="13" y="64" fill="#8a8a85" font-size="7">equivalente estimado</text></g>
+      <g transform="translate(960 194)"><rect width="134" height="76" rx="12" fill="white" stroke="#e0e0dc"/><text x="13" y="22" fill="#777772" font-size="8">Próxima cobrança</text><text x="13" y="48" fill="#0a0a0a" font-size="18" font-weight="650">3 dias</text><text x="13" y="64" fill="#8a8a85" font-size="7">Netflix · R$ 55,90</text></g>
+      <g transform="translate(700 283)"><rect width="255" height="204" rx="13" fill="white" stroke="#e0e0dc"/><text x="16" y="27" fill="#777772" font-size="7" font-weight="650" letter-spacing="1">EVOLUÇÃO</text><text x="16" y="48" fill="#0a0a0a" font-size="12" font-weight="650">Gastos mensais</text><path d="M18 162H237M18 124H237M18 86H237" stroke="#eee"/><path d="M20 158C50 150 61 133 88 138C113 143 125 102 151 111C178 120 194 74 235 67" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M20 158C50 150 61 133 88 138C113 143 125 102 151 111C178 120 194 74 235 67V177H20Z" fill="#0a0a0a" fill-opacity=".045"/><circle cx="235" cy="67" r="4" fill="#0a0a0a"/></g>
+      <g transform="translate(968 283)"><rect width="126" height="204" rx="13" fill="white" stroke="#e0e0dc"/><text x="14" y="28" fill="#777772" font-size="7" font-weight="650">PRÓXIMAS</text><text x="14" y="48" fill="#0a0a0a" font-size="11" font-weight="650">Cobranças</text><g fill="#ececea"><circle cx="27" cy="76" r="11"/><circle cx="27" cy="122" r="11"/><circle cx="27" cy="168" r="11"/></g><g fill="#242424"><rect x="45" y="69" width="43" height="6" rx="3"/><rect x="45" y="115" width="37" height="6" rx="3"/><rect x="45" y="161" width="48" height="6" rx="3"/></g><g fill="#b6b6b0"><rect x="45" y="80" width="58" height="5" rx="2.5"/><rect x="45" y="126" width="50" height="5" rx="2.5"/><rect x="45" y="172" width="43" height="5" rx="2.5"/></g><path d="M14 100H112M14 146H112" stroke="#eee"/></g>
+    </g>
+  </g>
+  <rect x="546" y="102" width="572" height="426" rx="22" stroke="white" stroke-opacity=".16"/>
+</svg>
