@@ -24,7 +24,7 @@
 </div>
 
 <div align="center">
-  <a href="https://assenso-painel.iagofreitasshorts2.chatgpt.site"><strong>Ver demonstração</strong></a>&nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://assenso-app.wryfoal12.chatgpt.site"><strong>Ver demonstração</strong></a>&nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#-sobre-o-projeto">Sobre</a>&nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#-funcionalidades">Funcionalidades</a>&nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#-como-executar">Instalação</a>&nbsp;&nbsp;•&nbsp;&nbsp;
@@ -49,7 +49,7 @@ O projeto segue uma abordagem **local-first**: assinaturas, preferências, foto 
 ## ◫ Interface
 
 <div align="center">
-  <a href="https://assenso-painel.iagofreitasshorts2.chatgpt.site">
+  <a href="https://assenso-app.wryfoal12.chatgpt.site">
     <img src="./public/screenshots/dashboard-desktop.png" alt="Dashboard do Assenso em tema claro" width="100%" />
   </a>
 </div>

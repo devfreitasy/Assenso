@@ -3,7 +3,7 @@ import "./globals.css";
 import { Providers } from "./providers";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://assenso-painel.iagofreitasshorts2.chatgpt.site"),
+  metadataBase: new URL("https://assenso-app.wryfoal12.chatgpt.site"),
   title: {
     default: "Assenso — Painel de assinaturas",
     template: "%s | Assenso",
